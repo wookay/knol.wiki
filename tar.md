@@ -7,7 +7,7 @@
 
 ~/head$ cd julia/deps/srccache/
 
-~/head/julia/deps/srccache$ mv ~/head/llvm-5.0.0.tar.xz .
+~/head/julia/deps/srccache$ mv ~/head/llvm-5.0.0.src.tar.xz .
 
-~/head/julia/deps/srccache$ tar xvJf llvm-5.0.0.tar.xz
+~/head/julia/deps/srccache$ tar xvJf llvm-5.0.0.src.tar.xz
 ```
