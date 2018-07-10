@@ -1,0 +1,15 @@
+iterm
+
+```
+#([\d]{4,6})
+https://github.com/JuliaLang/julia/pull/\1
+
+commit ([\d\w]{40})
+https://github.com/JuliaLang/julia/commit/\1
+
+(127\.0\.0\.1:[0-9]{4})
+http://\1
+
+(localhost:[0-9]{4})
+http://\1
+```
