@@ -1,6 +1,9 @@
 iterm
 
 ```
+(fix|fixes|Fix|Fixing|closes|Closes) #([\\d]{4,6})
+https://github.com/JuliaLang/julia/issues/\2
+
 #([\d]{4,6})
 https://github.com/JuliaLang/julia/pull/\1
 
